@@ -5,3 +5,4 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "tg-risk-sequence"
 version = "0.1.0"
+description = "Does a sequence model beat summary statistics on pooled account telemetry?"
