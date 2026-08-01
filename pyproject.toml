@@ -8,3 +8,4 @@ version = "0.1.0"
 description = "Does a sequence model beat summary statistics on pooled account telemetry?"
 readme = "README.md"
 requires-python = ">=3.10"
+license = { text = "MIT" }
