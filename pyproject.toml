@@ -16,3 +16,5 @@ dependencies = [
     "torch>=2.0",
     "tg-account-risk @ git+https://github.com/ItsOrv/tg-account-risk@main",
 ]
+
+[project.optional-dependencies]
