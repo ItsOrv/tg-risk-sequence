@@ -24,3 +24,4 @@ dev = ["pytest>=7.4"]
 tgseq = "tgseq.cli:main"
 
 [tool.setuptools.packages.find]
+where = ["src"]
