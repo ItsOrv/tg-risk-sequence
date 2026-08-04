@@ -25,3 +25,5 @@ tgseq = "tgseq.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.pytest.ini_options]
