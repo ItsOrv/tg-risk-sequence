@@ -6,3 +6,5 @@ often. The question here is whether a sequence model finds that structure by
 itself, given the same samples with no aggregation.
 
 Each example is the account's history up to a decision point, downsampled to a
+fixed number of steps, with the same label: does it degrade in the next 24h.
+"""
