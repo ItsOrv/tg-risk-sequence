@@ -5,3 +5,4 @@ were added by hand: how many trust transitions the account had made, and how
 often. The question here is whether a sequence model finds that structure by
 itself, given the same samples with no aggregation.
 
+Each example is the account's history up to a decision point, downsampled to a
