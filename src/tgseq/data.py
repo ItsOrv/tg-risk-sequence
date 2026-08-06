@@ -3,3 +3,5 @@
 The tabular model in tg-account-risk only worked once whole-history features
 were added by hand: how many trust transitions the account had made, and how
 often. The question here is whether a sequence model finds that structure by
+itself, given the same samples with no aggregation.
+
