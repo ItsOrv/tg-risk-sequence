@@ -16,3 +16,5 @@ import numpy as np
 import torch
 from torch.utils.data import Dataset
 
+from tgrisk.simulate import DEGRADED_LEVELS, HEALTHY_LEVELS, TRUST_LEVELS
+
