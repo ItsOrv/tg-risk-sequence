@@ -23,3 +23,5 @@ N_CHANNELS = 3  # score, trust code, flood delta
 
 
 @dataclass(frozen=True)
+class SequenceSpec:
+    steps: int = 96          # timesteps kept per example
