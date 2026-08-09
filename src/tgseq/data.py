@@ -22,3 +22,4 @@ TRUST_CODE = {level: index for index, level in enumerate(TRUST_LEVELS)}
 N_CHANNELS = 3  # score, trust code, flood delta
 
 
+@dataclass(frozen=True)
