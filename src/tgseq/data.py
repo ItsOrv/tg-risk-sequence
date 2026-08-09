@@ -20,3 +20,5 @@ from tgrisk.simulate import DEGRADED_LEVELS, HEALTHY_LEVELS, TRUST_LEVELS
 
 TRUST_CODE = {level: index for index, level in enumerate(TRUST_LEVELS)}
 N_CHANNELS = 3  # score, trust code, flood delta
+
+
