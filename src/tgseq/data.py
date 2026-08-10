@@ -26,3 +26,5 @@ N_CHANNELS = 3  # score, trust code, flood delta
 class SequenceSpec:
     steps: int = 96          # timesteps kept per example
     horizon_hours: int = 24
+    stride_hours: int = 6
+    min_history_hours: int = 48
