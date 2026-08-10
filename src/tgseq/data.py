@@ -28,3 +28,4 @@ class SequenceSpec:
     horizon_hours: int = 24
     stride_hours: int = 6
     min_history_hours: int = 48
+
