@@ -29,3 +29,4 @@ class SequenceSpec:
     stride_hours: int = 6
     min_history_hours: int = 48
 
+    def __post_init__(self):
