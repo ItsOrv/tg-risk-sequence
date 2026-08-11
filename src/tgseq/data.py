@@ -33,3 +33,5 @@ class SequenceSpec:
         if self.steps < 2:
             raise ValueError("steps must be at least 2")
         if self.min_history_hours < 1:
+            raise ValueError("min_history_hours must be positive")
+
