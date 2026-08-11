@@ -35,3 +35,4 @@ class SequenceSpec:
         if self.min_history_hours < 1:
             raise ValueError("min_history_hours must be positive")
 
+
