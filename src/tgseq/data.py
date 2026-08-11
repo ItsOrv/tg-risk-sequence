@@ -30,3 +30,5 @@ class SequenceSpec:
     min_history_hours: int = 48
 
     def __post_init__(self):
+        if self.steps < 2:
+            raise ValueError("steps must be at least 2")
