@@ -40,3 +40,5 @@ def _resample(values: np.ndarray, steps: int) -> np.ndarray:
     """Linearly index a variable-length history down to a fixed grid.
 
     Histories grow as an account ages. Padding to the longest would make most
+    of the batch padding; this keeps the shape of the trajectory instead of its
+    absolute length, which is what the model is being asked about.
