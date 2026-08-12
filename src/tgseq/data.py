@@ -39,3 +39,4 @@ class SequenceSpec:
 def _resample(values: np.ndarray, steps: int) -> np.ndarray:
     """Linearly index a variable-length history down to a fixed grid.
 
+    Histories grow as an account ages. Padding to the longest would make most
