@@ -45,3 +45,4 @@ def _resample(values: np.ndarray, steps: int) -> np.ndarray:
     """
     if len(values) == steps:
         return values
+    positions = np.linspace(0, len(values) - 1, steps)
