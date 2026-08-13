@@ -43,3 +43,5 @@ def _resample(values: np.ndarray, steps: int) -> np.ndarray:
     of the batch padding; this keeps the shape of the trajectory instead of its
     absolute length, which is what the model is being asked about.
     """
+    if len(values) == steps:
+        return values
