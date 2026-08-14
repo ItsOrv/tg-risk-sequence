@@ -49,3 +49,4 @@ def _resample(values: np.ndarray, steps: int) -> np.ndarray:
     return np.interp(positions, np.arange(len(values)), values)
 
 
+def build_sequences(frame, spec: SequenceSpec | None = None):
