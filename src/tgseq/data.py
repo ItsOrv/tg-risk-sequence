@@ -52,3 +52,4 @@ def _resample(values: np.ndarray, steps: int) -> np.ndarray:
 def build_sequences(frame, spec: SequenceSpec | None = None):
     """Return (X, y, groups): float32 [n, steps, channels], int labels, account ids."""
     spec = spec or SequenceSpec()
+    frame = frame.sort_values(["account_id", "recorded_at"])
