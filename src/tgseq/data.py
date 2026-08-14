@@ -48,3 +48,4 @@ def _resample(values: np.ndarray, steps: int) -> np.ndarray:
     positions = np.linspace(0, len(values) - 1, steps)
     return np.interp(positions, np.arange(len(values)), values)
 
+
