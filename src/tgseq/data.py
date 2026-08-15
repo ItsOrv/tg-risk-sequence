@@ -55,3 +55,4 @@ def build_sequences(frame, spec: SequenceSpec | None = None):
     frame = frame.sort_values(["account_id", "recorded_at"])
 
     first = frame[frame["account_id"] == frame["account_id"].iloc[0]]
+    times = first["recorded_at"].to_numpy()
