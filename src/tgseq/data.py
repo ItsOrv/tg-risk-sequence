@@ -58,3 +58,4 @@ def build_sequences(frame, spec: SequenceSpec | None = None):
     times = first["recorded_at"].to_numpy()
     if len(times) < 2:
         raise ValueError("need at least two samples per account")
+    step_seconds = np.median(np.diff(times).astype("timedelta64[s]").astype(float))
