@@ -56,3 +56,5 @@ def build_sequences(frame, spec: SequenceSpec | None = None):
 
     first = frame[frame["account_id"] == frame["account_id"].iloc[0]]
     times = first["recorded_at"].to_numpy()
+    if len(times) < 2:
+        raise ValueError("need at least two samples per account")
