@@ -62,3 +62,4 @@ def build_sequences(frame, spec: SequenceSpec | None = None):
     per_hour = 3600.0 / step_seconds
 
     horizon = max(int(round(spec.horizon_hours * per_hour)), 1)
+    stride = max(int(round(spec.stride_hours * per_hour)), 1)
