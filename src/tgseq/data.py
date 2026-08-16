@@ -60,3 +60,5 @@ def build_sequences(frame, spec: SequenceSpec | None = None):
         raise ValueError("need at least two samples per account")
     step_seconds = np.median(np.diff(times).astype("timedelta64[s]").astype(float))
     per_hour = 3600.0 / step_seconds
+
+    horizon = max(int(round(spec.horizon_hours * per_hour)), 1)
