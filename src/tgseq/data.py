@@ -68,3 +68,4 @@ def build_sequences(frame, spec: SequenceSpec | None = None):
     healthy, degraded = set(HEALTHY_LEVELS), set(DEGRADED_LEVELS)
     sequences, labels, groups = [], [], []
 
+    for account_id, group in frame.groupby("account_id", sort=True):
