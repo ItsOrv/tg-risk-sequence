@@ -65,3 +65,4 @@ def build_sequences(frame, spec: SequenceSpec | None = None):
     stride = max(int(round(spec.stride_hours * per_hour)), 1)
     minimum = max(int(round(spec.min_history_hours * per_hour)), 2)
 
+    healthy, degraded = set(HEALTHY_LEVELS), set(DEGRADED_LEVELS)
