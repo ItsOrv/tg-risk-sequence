@@ -66,3 +66,5 @@ def build_sequences(frame, spec: SequenceSpec | None = None):
     minimum = max(int(round(spec.min_history_hours * per_hour)), 2)
 
     healthy, degraded = set(HEALTHY_LEVELS), set(DEGRADED_LEVELS)
+    sequences, labels, groups = [], [], []
+
