@@ -72,3 +72,4 @@ def build_sequences(frame, spec: SequenceSpec | None = None):
         levels = group["trust_level"].astype(str).to_numpy()
         scores = group["score"].to_numpy(dtype=float)
         floods = group["flood_count"].to_numpy(dtype=float)
+        codes = np.array([TRUST_CODE[level] for level in levels], dtype=float)
