@@ -69,3 +69,5 @@ def build_sequences(frame, spec: SequenceSpec | None = None):
     sequences, labels, groups = [], [], []
 
     for account_id, group in frame.groupby("account_id", sort=True):
+        levels = group["trust_level"].astype(str).to_numpy()
+        scores = group["score"].to_numpy(dtype=float)
