@@ -79,3 +79,5 @@ def build_sequences(frame, spec: SequenceSpec | None = None):
             if not healthy.issuperset(set(levels[:end])):
                 # Once an account has degraded its later history is a different
                 # process; the question is about the run-up to the first event.
+                break
+
