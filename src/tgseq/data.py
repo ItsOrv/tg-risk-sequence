@@ -75,3 +75,4 @@ def build_sequences(frame, spec: SequenceSpec | None = None):
         codes = np.array([TRUST_CODE[level] for level in levels], dtype=float)
         total = len(group)
 
+        for end in range(minimum, total - horizon + 1, stride):
