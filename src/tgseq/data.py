@@ -82,3 +82,4 @@ def build_sequences(frame, spec: SequenceSpec | None = None):
                 break
 
             history_scores = scores[:end]
+            history_codes = codes[:end]
