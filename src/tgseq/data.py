@@ -81,3 +81,4 @@ def build_sequences(frame, spec: SequenceSpec | None = None):
                 # process; the question is about the run-up to the first event.
                 break
 
+            history_scores = scores[:end]
