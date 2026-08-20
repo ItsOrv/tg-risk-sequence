@@ -83,3 +83,5 @@ def build_sequences(frame, spec: SequenceSpec | None = None):
 
             history_scores = scores[:end]
             history_codes = codes[:end]
+            history_floods = np.diff(floods[:end], prepend=floods[0])
+
