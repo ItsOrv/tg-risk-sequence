@@ -89,3 +89,5 @@ def build_sequences(frame, spec: SequenceSpec | None = None):
                 [
                     _resample(history_scores, spec.steps),
                     _resample(history_codes, spec.steps),
+                    _resample(history_floods, spec.steps),
+                ],
