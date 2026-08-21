@@ -88,3 +88,4 @@ def build_sequences(frame, spec: SequenceSpec | None = None):
             stacked = np.stack(
                 [
                     _resample(history_scores, spec.steps),
+                    _resample(history_codes, spec.steps),
