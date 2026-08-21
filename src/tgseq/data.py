@@ -86,3 +86,5 @@ def build_sequences(frame, spec: SequenceSpec | None = None):
             history_floods = np.diff(floods[:end], prepend=floods[0])
 
             stacked = np.stack(
+                [
+                    _resample(history_scores, spec.steps),
