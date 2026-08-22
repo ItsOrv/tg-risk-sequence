@@ -95,3 +95,4 @@ def build_sequences(frame, spec: SequenceSpec | None = None):
             )
             sequences.append(stacked)
             labels.append(int(bool(degraded.intersection(levels[end: end + horizon]))))
+            groups.append(account_id)
