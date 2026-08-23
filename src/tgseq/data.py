@@ -101,3 +101,4 @@ def build_sequences(frame, spec: SequenceSpec | None = None):
         raise ValueError("no sequences produced; check min_history_hours against the series")
 
     return (
+        np.asarray(sequences, dtype=np.float32),
