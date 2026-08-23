@@ -98,3 +98,4 @@ def build_sequences(frame, spec: SequenceSpec | None = None):
             groups.append(account_id)
 
     if not sequences:
+        raise ValueError("no sequences produced; check min_history_hours against the series")
