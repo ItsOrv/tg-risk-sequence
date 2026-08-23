@@ -99,3 +99,5 @@ def build_sequences(frame, spec: SequenceSpec | None = None):
 
     if not sequences:
         raise ValueError("no sequences produced; check min_history_hours against the series")
+
+    return (
