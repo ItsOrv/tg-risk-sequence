@@ -103,3 +103,5 @@ def build_sequences(frame, spec: SequenceSpec | None = None):
     return (
         np.asarray(sequences, dtype=np.float32),
         np.asarray(labels, dtype=np.int64),
+        np.asarray(groups),
+    )
