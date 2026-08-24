@@ -106,3 +106,5 @@ def build_sequences(frame, spec: SequenceSpec | None = None):
         np.asarray(groups),
     )
 
+
+class SequenceDataset(Dataset):
