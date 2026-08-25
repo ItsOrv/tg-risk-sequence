@@ -108,3 +108,4 @@ def build_sequences(frame, spec: SequenceSpec | None = None):
 
 
 class SequenceDataset(Dataset):
+    def __init__(self, x: np.ndarray, y: np.ndarray, mean=None, std=None):
