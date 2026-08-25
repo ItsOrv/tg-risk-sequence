@@ -112,3 +112,4 @@ class SequenceDataset(Dataset):
         self.mean = x.reshape(-1, x.shape[-1]).mean(axis=0) if mean is None else mean
         # Guard against a constant channel: flood delta is all zeros for most
         # accounts, and dividing by its standard deviation yields nan.
+        raw_std = x.reshape(-1, x.shape[-1]).std(axis=0) if std is None else std
