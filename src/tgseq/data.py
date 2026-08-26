@@ -118,3 +118,4 @@ class SequenceDataset(Dataset):
         self.x = torch.from_numpy((x - self.mean) / self.std).float()
         self.y = torch.from_numpy(y).float()
 
+    def __len__(self):
