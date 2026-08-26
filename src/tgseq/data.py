@@ -116,3 +116,5 @@ class SequenceDataset(Dataset):
         self.std = np.where(raw_std < 1e-6, 1.0, raw_std)
 
         self.x = torch.from_numpy((x - self.mean) / self.std).float()
+        self.y = torch.from_numpy(y).float()
+
