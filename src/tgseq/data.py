@@ -119,3 +119,5 @@ class SequenceDataset(Dataset):
         self.y = torch.from_numpy(y).float()
 
     def __len__(self):
+        return len(self.y)
+
