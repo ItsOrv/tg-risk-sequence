@@ -8,3 +8,5 @@ from torch import nn
 class RiskGRU(nn.Module):
     def __init__(self, n_channels: int = 3, hidden: int = 32, layers: int = 1, dropout: float = 0.2):
         super().__init__()
+        self.gru = nn.GRU(
+            input_size=n_channels,
