@@ -13,3 +13,4 @@ class RiskGRU(nn.Module):
             hidden_size=hidden,
             num_layers=layers,
             batch_first=True,
+            dropout=dropout if layers > 1 else 0.0,
