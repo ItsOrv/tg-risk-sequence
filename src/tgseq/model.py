@@ -11,3 +11,5 @@ class RiskGRU(nn.Module):
         self.gru = nn.GRU(
             input_size=n_channels,
             hidden_size=hidden,
+            num_layers=layers,
+            batch_first=True,
