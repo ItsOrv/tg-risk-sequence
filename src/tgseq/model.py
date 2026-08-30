@@ -10,3 +10,4 @@ class RiskGRU(nn.Module):
         super().__init__()
         self.gru = nn.GRU(
             input_size=n_channels,
+            hidden_size=hidden,
