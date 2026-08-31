@@ -20,3 +20,4 @@ class RiskGRU(nn.Module):
             nn.Linear(hidden, 1),
         )
 
+    def forward(self, x: torch.Tensor) -> torch.Tensor:
