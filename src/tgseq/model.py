@@ -17,3 +17,4 @@ class RiskGRU(nn.Module):
         )
         self.head = nn.Sequential(
             nn.Dropout(dropout),
+            nn.Linear(hidden, 1),
