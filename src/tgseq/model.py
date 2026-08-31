@@ -16,3 +16,4 @@ class RiskGRU(nn.Module):
             dropout=dropout if layers > 1 else 0.0,
         )
         self.head = nn.Sequential(
+            nn.Dropout(dropout),
