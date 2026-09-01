@@ -24,3 +24,5 @@ class RiskGRU(nn.Module):
         output, _ = self.gru(x)
         # Last step only: the label is about what happens next, so the summary
         # the model needs is the state it has arrived at.
+        return self.head(output[:, -1, :]).squeeze(-1)
+
