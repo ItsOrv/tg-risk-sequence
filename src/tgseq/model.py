@@ -23,3 +23,4 @@ class RiskGRU(nn.Module):
     def forward(self, x: torch.Tensor) -> torch.Tensor:
         output, _ = self.gru(x)
         # Last step only: the label is about what happens next, so the summary
+        # the model needs is the state it has arrived at.
