@@ -27,3 +27,4 @@ class RiskGRU(nn.Module):
         return self.head(output[:, -1, :]).squeeze(-1)
 
 
+def positive_weight(labels: torch.Tensor) -> torch.Tensor:
