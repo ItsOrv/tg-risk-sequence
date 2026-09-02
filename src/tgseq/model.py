@@ -26,3 +26,4 @@ class RiskGRU(nn.Module):
         # the model needs is the state it has arrived at.
         return self.head(output[:, -1, :]).squeeze(-1)
 
+
