@@ -28,3 +28,5 @@ class RiskGRU(nn.Module):
 
 
 def positive_weight(labels: torch.Tensor) -> torch.Tensor:
+    """pos_weight for BCEWithLogitsLoss at a fraction of a percent positives.
+
