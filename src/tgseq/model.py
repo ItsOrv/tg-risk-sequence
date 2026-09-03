@@ -34,3 +34,5 @@ def positive_weight(labels: torch.Tensor) -> torch.Tensor:
     """
     positives = labels.sum()
     negatives = len(labels) - positives
+    if positives == 0:
+        return torch.tensor(1.0)
