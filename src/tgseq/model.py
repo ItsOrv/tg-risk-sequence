@@ -33,3 +33,4 @@ def positive_weight(labels: torch.Tensor) -> torch.Tensor:
     Without it the model learns to answer "no" and stops there.
     """
     positives = labels.sum()
+    negatives = len(labels) - positives
