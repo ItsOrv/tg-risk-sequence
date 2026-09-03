@@ -36,3 +36,4 @@ def positive_weight(labels: torch.Tensor) -> torch.Tensor:
     negatives = len(labels) - positives
     if positives == 0:
         return torch.tensor(1.0)
+    return (negatives / positives).clone().detach()
