@@ -1,1 +1,3 @@
 """Training loop with account-disjoint splits and early stopping on validation AP."""
+from __future__ import annotations
+
