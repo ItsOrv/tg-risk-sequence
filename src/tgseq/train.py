@@ -14,3 +14,4 @@ from .model import RiskGRU, positive_weight
 
 
 @dataclass
+class TrainConfig:
