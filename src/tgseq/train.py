@@ -15,3 +15,5 @@ from .model import RiskGRU, positive_weight
 
 @dataclass
 class TrainConfig:
+    epochs: int = 40
+    batch_size: int = 128
