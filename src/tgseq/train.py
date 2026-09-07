@@ -17,3 +17,4 @@ from .model import RiskGRU, positive_weight
 class TrainConfig:
     epochs: int = 40
     batch_size: int = 128
+    learning_rate: float = 1e-3
