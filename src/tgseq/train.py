@@ -19,3 +19,5 @@ class TrainConfig:
     batch_size: int = 128
     learning_rate: float = 1e-3
     hidden: int = 32
+    patience: int = 6
+    seed: int = 0
