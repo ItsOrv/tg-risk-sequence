@@ -22,3 +22,5 @@ class TrainConfig:
     patience: int = 6
     seed: int = 0
 
+
+def split_by_account(groups: np.ndarray, fractions=(0.6, 0.2), seed: int = 0):
