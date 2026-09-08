@@ -21,3 +21,4 @@ class TrainConfig:
     hidden: int = 32
     patience: int = 6
     seed: int = 0
+
