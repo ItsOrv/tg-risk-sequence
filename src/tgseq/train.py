@@ -27,3 +27,4 @@ def split_by_account(groups: np.ndarray, fractions=(0.6, 0.2), seed: int = 0):
     """Disjoint account ids for train/validation/test.
 
     Splitting rows instead would put windows from the same account on both
+    sides, and adjacent windows share almost all their history.
