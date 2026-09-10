@@ -34,3 +34,4 @@ def split_by_account(groups: np.ndarray, fractions=(0.6, 0.2), seed: int = 0):
     rng.shuffle(accounts)
 
     first = int(len(accounts) * fractions[0])
+    second = first + int(len(accounts) * fractions[1])
