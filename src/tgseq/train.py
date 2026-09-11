@@ -38,3 +38,4 @@ def split_by_account(groups: np.ndarray, fractions=(0.6, 0.2), seed: int = 0):
     parts = (accounts[:first], accounts[first:second], accounts[second:])
     return tuple(np.isin(groups, part) for part in parts)
 
+
