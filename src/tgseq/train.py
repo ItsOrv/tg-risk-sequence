@@ -41,3 +41,4 @@ def split_by_account(groups: np.ndarray, fractions=(0.6, 0.2), seed: int = 0):
 
 def train(x: np.ndarray, y: np.ndarray, groups: np.ndarray, config: TrainConfig | None = None):
     config = config or TrainConfig()
+    torch.manual_seed(config.seed)
