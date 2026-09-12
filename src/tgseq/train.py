@@ -44,3 +44,4 @@ def train(x: np.ndarray, y: np.ndarray, groups: np.ndarray, config: TrainConfig 
     torch.manual_seed(config.seed)
 
     train_mask, valid_mask, test_mask = split_by_account(groups, seed=config.seed)
+    for name, mask in (("train", train_mask), ("validation", valid_mask), ("test", test_mask)):
