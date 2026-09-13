@@ -49,3 +49,5 @@ def train(x: np.ndarray, y: np.ndarray, groups: np.ndarray, config: TrainConfig 
             raise ValueError(f"{name} split has no positives; simulate more accounts")
 
     train_set = SequenceDataset(x[train_mask], y[train_mask])
+    # Validation and test are normalised with the training statistics.
+    valid_set = SequenceDataset(x[valid_mask], y[valid_mask], train_set.mean, train_set.std)
