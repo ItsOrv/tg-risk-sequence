@@ -48,3 +48,4 @@ def train(x: np.ndarray, y: np.ndarray, groups: np.ndarray, config: TrainConfig 
         if y[mask].sum() == 0:
             raise ValueError(f"{name} split has no positives; simulate more accounts")
 
+    train_set = SequenceDataset(x[train_mask], y[train_mask])
