@@ -56,3 +56,5 @@ def train(x: np.ndarray, y: np.ndarray, groups: np.ndarray, config: TrainConfig 
     loader = DataLoader(train_set, batch_size=config.batch_size, shuffle=True)
     model = RiskGRU(n_channels=x.shape[-1], hidden=config.hidden)
     loss_fn = nn.BCEWithLogitsLoss(pos_weight=positive_weight(train_set.y))
+    optimiser = torch.optim.Adam(model.parameters(), lr=config.learning_rate)
+
