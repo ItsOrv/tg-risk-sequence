@@ -52,3 +52,5 @@ def train(x: np.ndarray, y: np.ndarray, groups: np.ndarray, config: TrainConfig 
     # Validation and test are normalised with the training statistics.
     valid_set = SequenceDataset(x[valid_mask], y[valid_mask], train_set.mean, train_set.std)
     test_set = SequenceDataset(x[test_mask], y[test_mask], train_set.mean, train_set.std)
+
+    loader = DataLoader(train_set, batch_size=config.batch_size, shuffle=True)
