@@ -54,3 +54,4 @@ def train(x: np.ndarray, y: np.ndarray, groups: np.ndarray, config: TrainConfig 
     test_set = SequenceDataset(x[test_mask], y[test_mask], train_set.mean, train_set.std)
 
     loader = DataLoader(train_set, batch_size=config.batch_size, shuffle=True)
+    model = RiskGRU(n_channels=x.shape[-1], hidden=config.hidden)
