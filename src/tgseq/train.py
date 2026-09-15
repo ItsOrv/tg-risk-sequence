@@ -58,3 +58,4 @@ def train(x: np.ndarray, y: np.ndarray, groups: np.ndarray, config: TrainConfig 
     loss_fn = nn.BCEWithLogitsLoss(pos_weight=positive_weight(train_set.y))
     optimiser = torch.optim.Adam(model.parameters(), lr=config.learning_rate)
 
+    best_ap, best_state, waited = -1.0, None, 0
