@@ -62,3 +62,5 @@ def train(x: np.ndarray, y: np.ndarray, groups: np.ndarray, config: TrainConfig 
     history = []
 
     for epoch in range(config.epochs):
+        model.train()
+        total = 0.0
