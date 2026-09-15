@@ -59,3 +59,5 @@ def train(x: np.ndarray, y: np.ndarray, groups: np.ndarray, config: TrainConfig 
     optimiser = torch.optim.Adam(model.parameters(), lr=config.learning_rate)
 
     best_ap, best_state, waited = -1.0, None, 0
+    history = []
+
