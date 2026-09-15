@@ -61,3 +61,4 @@ def train(x: np.ndarray, y: np.ndarray, groups: np.ndarray, config: TrainConfig 
     best_ap, best_state, waited = -1.0, None, 0
     history = []
 
+    for epoch in range(config.epochs):
