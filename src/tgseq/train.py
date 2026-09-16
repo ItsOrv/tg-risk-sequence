@@ -64,3 +64,4 @@ def train(x: np.ndarray, y: np.ndarray, groups: np.ndarray, config: TrainConfig 
     for epoch in range(config.epochs):
         model.train()
         total = 0.0
+        for batch_x, batch_y in loader:
