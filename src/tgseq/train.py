@@ -65,3 +65,4 @@ def train(x: np.ndarray, y: np.ndarray, groups: np.ndarray, config: TrainConfig 
         model.train()
         total = 0.0
         for batch_x, batch_y in loader:
+            optimiser.zero_grad()
