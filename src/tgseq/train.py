@@ -71,3 +71,4 @@ def train(x: np.ndarray, y: np.ndarray, groups: np.ndarray, config: TrainConfig 
             optimiser.step()
             total += loss.item() * len(batch_y)
 
+        valid_ap = evaluate(model, valid_set)
