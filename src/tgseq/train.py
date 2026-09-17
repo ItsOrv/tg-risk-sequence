@@ -69,3 +69,5 @@ def train(x: np.ndarray, y: np.ndarray, groups: np.ndarray, config: TrainConfig 
             loss = loss_fn(model(batch_x), batch_y)
             loss.backward()
             optimiser.step()
+            total += loss.item() * len(batch_y)
+
