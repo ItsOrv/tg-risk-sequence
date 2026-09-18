@@ -78,3 +78,4 @@ def train(x: np.ndarray, y: np.ndarray, groups: np.ndarray, config: TrainConfig 
             best_ap, waited = valid_ap, 0
             best_state = {k: v.clone() for k, v in model.state_dict().items()}
         else:
+            waited += 1
