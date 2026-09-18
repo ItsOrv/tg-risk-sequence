@@ -75,3 +75,4 @@ def train(x: np.ndarray, y: np.ndarray, groups: np.ndarray, config: TrainConfig 
         history.append({"epoch": epoch, "loss": total / len(train_set), "valid_ap": valid_ap})
 
         if valid_ap > best_ap:
+            best_ap, waited = valid_ap, 0
