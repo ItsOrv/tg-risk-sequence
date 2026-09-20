@@ -88,3 +88,4 @@ def train(x: np.ndarray, y: np.ndarray, groups: np.ndarray, config: TrainConfig 
     return model, {
         "validation_ap": best_ap,
         "test_ap": evaluate(model, test_set),
+        "test_positives": int(test_set.y.sum().item()),
