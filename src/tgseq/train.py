@@ -86,3 +86,5 @@ def train(x: np.ndarray, y: np.ndarray, groups: np.ndarray, config: TrainConfig 
         model.load_state_dict(best_state)
 
     return model, {
+        "validation_ap": best_ap,
+        "test_ap": evaluate(model, test_set),
