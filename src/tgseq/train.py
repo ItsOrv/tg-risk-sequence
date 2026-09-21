@@ -92,3 +92,5 @@ def train(x: np.ndarray, y: np.ndarray, groups: np.ndarray, config: TrainConfig 
         "test_rows": len(test_set),
         "epochs_run": len(history),
         "history": history,
+    }
+
