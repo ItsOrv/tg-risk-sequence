@@ -99,3 +99,5 @@ def train(x: np.ndarray, y: np.ndarray, groups: np.ndarray, config: TrainConfig 
 def evaluate(model: nn.Module, dataset: SequenceDataset) -> float:
     model.eval()
     scores = torch.sigmoid(model(dataset.x)).numpy()
+    labels = dataset.y.numpy()
+    if labels.sum() == 0:
