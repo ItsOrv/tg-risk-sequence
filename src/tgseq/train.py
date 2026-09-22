@@ -101,3 +101,4 @@ def evaluate(model: nn.Module, dataset: SequenceDataset) -> float:
     scores = torch.sigmoid(model(dataset.x)).numpy()
     labels = dataset.y.numpy()
     if labels.sum() == 0:
+        return float("nan")
