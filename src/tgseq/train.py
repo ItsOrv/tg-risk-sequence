@@ -96,3 +96,5 @@ def train(x: np.ndarray, y: np.ndarray, groups: np.ndarray, config: TrainConfig 
 
 
 @torch.no_grad()
+def evaluate(model: nn.Module, dataset: SequenceDataset) -> float:
+    model.eval()
