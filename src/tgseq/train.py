@@ -102,3 +102,4 @@ def evaluate(model: nn.Module, dataset: SequenceDataset) -> float:
     labels = dataset.y.numpy()
     if labels.sum() == 0:
         return float("nan")
+    return float(average_precision_score(labels, scores))
