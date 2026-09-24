@@ -6,3 +6,4 @@ statistics per channel, the GRU gets the sequence. Anything else and the
 comparison is not about representation at all.
 """
 from __future__ import annotations
+
