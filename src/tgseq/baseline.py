@@ -3,3 +3,4 @@
 Same simulation, same accounts, same labels, same split. The only thing that
 changes is the representation: a gradient boosting model gets summary
 statistics per channel, the GRU gets the sequence. Anything else and the
+comparison is not about representation at all.
