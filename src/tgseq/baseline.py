@@ -7,3 +7,4 @@ comparison is not about representation at all.
 """
 from __future__ import annotations
 
+import numpy as np
