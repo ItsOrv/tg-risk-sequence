@@ -16,3 +16,4 @@ from .train import split_by_account
 
 def summarise(x: np.ndarray) -> np.ndarray:
     """Per-channel summaries: the hand-built features, computed mechanically."""
+    mean = x.mean(axis=1)
