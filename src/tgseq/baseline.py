@@ -20,3 +20,4 @@ def summarise(x: np.ndarray) -> np.ndarray:
     minimum = x.min(axis=1)
     maximum = x.max(axis=1)
     deviation = x.std(axis=1)
+    last = x[:, -1, :]
