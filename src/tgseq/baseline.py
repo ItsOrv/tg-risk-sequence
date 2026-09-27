@@ -21,3 +21,5 @@ def summarise(x: np.ndarray) -> np.ndarray:
     maximum = x.max(axis=1)
     deviation = x.std(axis=1)
     last = x[:, -1, :]
+    first_half = x[:, : x.shape[1] // 2, :].mean(axis=1)
+    second_half = x[:, x.shape[1] // 2:, :].mean(axis=1)
