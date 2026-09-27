@@ -23,3 +23,4 @@ def summarise(x: np.ndarray) -> np.ndarray:
     last = x[:, -1, :]
     first_half = x[:, : x.shape[1] // 2, :].mean(axis=1)
     second_half = x[:, x.shape[1] // 2:, :].mean(axis=1)
+    drift = second_half - first_half
