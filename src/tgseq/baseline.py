@@ -18,3 +18,5 @@ def summarise(x: np.ndarray) -> np.ndarray:
     """Per-channel summaries: the hand-built features, computed mechanically."""
     mean = x.mean(axis=1)
     minimum = x.min(axis=1)
+    maximum = x.max(axis=1)
+    deviation = x.std(axis=1)
