@@ -28,3 +28,5 @@ def summarise(x: np.ndarray) -> np.ndarray:
     return np.concatenate([mean, minimum, maximum, deviation, last, drift], axis=1)
 
 
+def run_baseline(x: np.ndarray, y: np.ndarray, groups: np.ndarray, seed: int = 0,
+                 max_iter: int = 300) -> dict:
