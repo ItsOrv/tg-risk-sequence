@@ -27,3 +27,4 @@ def summarise(x: np.ndarray) -> np.ndarray:
 
     return np.concatenate([mean, minimum, maximum, deviation, last, drift], axis=1)
 
+
