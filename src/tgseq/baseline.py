@@ -26,3 +26,4 @@ def summarise(x: np.ndarray) -> np.ndarray:
     drift = second_half - first_half
 
     return np.concatenate([mean, minimum, maximum, deviation, last, drift], axis=1)
+
