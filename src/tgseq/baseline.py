@@ -30,3 +30,4 @@ def summarise(x: np.ndarray) -> np.ndarray:
 
 def run_baseline(x: np.ndarray, y: np.ndarray, groups: np.ndarray, seed: int = 0,
                  max_iter: int = 300) -> dict:
+    train_mask, valid_mask, test_mask = split_by_account(groups, seed=seed)
