@@ -34,3 +34,5 @@ def run_baseline(x: np.ndarray, y: np.ndarray, groups: np.ndarray, seed: int = 0
     features = summarise(x)
 
     # The GRU gets a validation split for early stopping, so the baseline is
+    # trained on train+validation to keep the data budget the same.
+    fit_mask = train_mask | valid_mask
