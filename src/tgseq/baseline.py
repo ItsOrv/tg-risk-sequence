@@ -38,3 +38,5 @@ def run_baseline(x: np.ndarray, y: np.ndarray, groups: np.ndarray, seed: int = 0
     fit_mask = train_mask | valid_mask
 
     model = HistGradientBoostingClassifier(
+        max_iter=max_iter,
+        learning_rate=0.06,
