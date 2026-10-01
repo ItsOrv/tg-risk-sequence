@@ -43,3 +43,4 @@ def run_baseline(x: np.ndarray, y: np.ndarray, groups: np.ndarray, seed: int = 0
         max_leaf_nodes=15,
         min_samples_leaf=40,
         l2_regularization=1.0,
+        class_weight="balanced",
