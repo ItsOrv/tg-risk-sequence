@@ -50,3 +50,4 @@ def run_baseline(x: np.ndarray, y: np.ndarray, groups: np.ndarray, seed: int = 0
     scores = model.predict_proba(features[test_mask])[:, 1]
 
     return {
+        "test_ap": float(average_precision_score(y[test_mask], scores)),
