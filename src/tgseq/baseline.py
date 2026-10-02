@@ -46,3 +46,4 @@ def run_baseline(x: np.ndarray, y: np.ndarray, groups: np.ndarray, seed: int = 0
         class_weight="balanced",
         random_state=seed,
     )
+    model.fit(features[fit_mask], y[fit_mask])
