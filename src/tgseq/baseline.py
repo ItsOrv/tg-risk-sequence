@@ -48,3 +48,5 @@ def run_baseline(x: np.ndarray, y: np.ndarray, groups: np.ndarray, seed: int = 0
     )
     model.fit(features[fit_mask], y[fit_mask])
     scores = model.predict_proba(features[test_mask])[:, 1]
+
+    return {
