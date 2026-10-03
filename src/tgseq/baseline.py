@@ -54,3 +54,4 @@ def run_baseline(x: np.ndarray, y: np.ndarray, groups: np.ndarray, seed: int = 0
         "test_positives": int(y[test_mask].sum()),
         "test_rows": int(test_mask.sum()),
         "prevalence": float(y[test_mask].mean()),
+    }
