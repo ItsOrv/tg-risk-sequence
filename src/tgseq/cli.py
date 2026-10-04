@@ -4,3 +4,5 @@ from __future__ import annotations
 import argparse
 import json
 import sys
+
+from tgrisk.simulate import SimulationConfig, simulate
