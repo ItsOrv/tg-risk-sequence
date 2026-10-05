@@ -9,3 +9,4 @@ from tgrisk.simulate import SimulationConfig, simulate
 
 from .baseline import run_baseline
 from .data import SequenceSpec, build_sequences
+from .train import TrainConfig, train
