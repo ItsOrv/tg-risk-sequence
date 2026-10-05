@@ -6,3 +6,4 @@ import json
 import sys
 
 from tgrisk.simulate import SimulationConfig, simulate
+
