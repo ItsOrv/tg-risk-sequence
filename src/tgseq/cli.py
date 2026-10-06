@@ -11,3 +11,5 @@ from .baseline import run_baseline
 from .data import SequenceSpec, build_sequences
 from .train import TrainConfig, train
 
+
+def cmd_compare(args) -> int:
