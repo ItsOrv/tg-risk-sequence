@@ -13,3 +13,4 @@ from .train import TrainConfig, train
 
 
 def cmd_compare(args) -> int:
+    frame = simulate(
