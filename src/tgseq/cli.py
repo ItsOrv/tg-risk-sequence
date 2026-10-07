@@ -20,3 +20,4 @@ def cmd_compare(args) -> int:
             seed=args.seed,
             risk_multiplier=args.risk_multiplier,
         )
+    )
