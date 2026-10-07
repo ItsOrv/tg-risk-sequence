@@ -17,3 +17,5 @@ def cmd_compare(args) -> int:
         SimulationConfig(
             n_accounts=args.accounts,
             days=args.days,
+            seed=args.seed,
+            risk_multiplier=args.risk_multiplier,
