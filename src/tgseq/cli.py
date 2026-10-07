@@ -16,3 +16,4 @@ def cmd_compare(args) -> int:
     frame = simulate(
         SimulationConfig(
             n_accounts=args.accounts,
+            days=args.days,
