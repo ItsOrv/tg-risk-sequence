@@ -21,3 +21,5 @@ def cmd_compare(args) -> int:
             risk_multiplier=args.risk_multiplier,
         )
     )
+    x, y, groups = build_sequences(frame, SequenceSpec(steps=args.steps))
+    print(f"{len(x):,} sequences, {int(y.sum()):,} positive ({y.mean():.2%})", flush=True)
