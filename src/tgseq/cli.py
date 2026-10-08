@@ -26,3 +26,4 @@ def cmd_compare(args) -> int:
 
     _, sequence_report = train(x, y, groups, TrainConfig(epochs=args.epochs, seed=args.seed))
     baseline_report = run_baseline(x, y, groups, seed=args.seed)
+
