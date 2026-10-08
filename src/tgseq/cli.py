@@ -24,3 +24,5 @@ def cmd_compare(args) -> int:
     x, y, groups = build_sequences(frame, SequenceSpec(steps=args.steps))
     print(f"{len(x):,} sequences, {int(y.sum()):,} positive ({y.mean():.2%})", flush=True)
 
+    _, sequence_report = train(x, y, groups, TrainConfig(epochs=args.epochs, seed=args.seed))
+    baseline_report = run_baseline(x, y, groups, seed=args.seed)
