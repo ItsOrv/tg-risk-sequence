@@ -32,3 +32,4 @@ def cmd_compare(args) -> int:
         "gbdt_on_summaries": baseline_report,
     }
     print(json.dumps(result, indent=2))
+
