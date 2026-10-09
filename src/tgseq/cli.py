@@ -30,3 +30,5 @@ def cmd_compare(args) -> int:
     result = {
         "gru": {k: v for k, v in sequence_report.items() if k != "history"},
         "gbdt_on_summaries": baseline_report,
+    }
+    print(json.dumps(result, indent=2))
