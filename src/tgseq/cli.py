@@ -33,3 +33,4 @@ def cmd_compare(args) -> int:
     }
     print(json.dumps(result, indent=2))
 
+    prevalence = baseline_report["prevalence"]
