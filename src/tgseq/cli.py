@@ -36,3 +36,4 @@ def cmd_compare(args) -> int:
     prevalence = baseline_report["prevalence"]
     print(
         f"\nprevalence {prevalence:.4f}"
+        f"\nGRU              AP {sequence_report['test_ap']:.4f}"
