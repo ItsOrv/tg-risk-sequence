@@ -42,3 +42,4 @@ def cmd_compare(args) -> int:
         f"  ({baseline_report['test_ap'] / prevalence:.2f}x prevalence)"
     )
     if args.out:
+        with open(args.out, "w", encoding="utf-8") as handle:
