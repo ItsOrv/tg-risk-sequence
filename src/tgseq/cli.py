@@ -39,3 +39,4 @@ def cmd_compare(args) -> int:
         f"\nGRU              AP {sequence_report['test_ap']:.4f}"
         f"  ({sequence_report['test_ap'] / prevalence:.2f}x prevalence)"
         f"\nGBDT summaries   AP {baseline_report['test_ap']:.4f}"
+        f"  ({baseline_report['test_ap'] / prevalence:.2f}x prevalence)"
