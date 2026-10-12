@@ -43,3 +43,4 @@ def cmd_compare(args) -> int:
     )
     if args.out:
         with open(args.out, "w", encoding="utf-8") as handle:
+            json.dump(result, handle, indent=2)
