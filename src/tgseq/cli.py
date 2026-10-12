@@ -46,3 +46,4 @@ def cmd_compare(args) -> int:
             json.dump(result, handle, indent=2)
     return 0
 
+
