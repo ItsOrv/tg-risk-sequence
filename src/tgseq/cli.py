@@ -47,3 +47,5 @@ def cmd_compare(args) -> int:
     return 0
 
 
+def main(argv=None) -> int:
+    parser = argparse.ArgumentParser(prog="tgseq", description=__doc__)
