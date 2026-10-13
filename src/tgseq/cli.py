@@ -53,3 +53,5 @@ def main(argv=None) -> int:
 
     p = sub.add_parser("compare", help="sequence model against summary statistics")
     p.add_argument("--accounts", type=int, default=600)
+    p.add_argument("--days", type=int, default=40)
+    p.add_argument("--risk-multiplier", type=float, default=40.0)
