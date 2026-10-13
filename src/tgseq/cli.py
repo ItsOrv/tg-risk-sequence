@@ -52,3 +52,4 @@ def main(argv=None) -> int:
     sub = parser.add_subparsers(dest="command", required=True)
 
     p = sub.add_parser("compare", help="sequence model against summary statistics")
+    p.add_argument("--accounts", type=int, default=600)
