@@ -50,3 +50,5 @@ def cmd_compare(args) -> int:
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(prog="tgseq", description=__doc__)
     sub = parser.add_subparsers(dest="command", required=True)
+
+    p = sub.add_parser("compare", help="sequence model against summary statistics")
