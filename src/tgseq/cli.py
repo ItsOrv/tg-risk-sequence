@@ -59,3 +59,4 @@ def main(argv=None) -> int:
     p.add_argument("--epochs", type=int, default=25)
     p.add_argument("--seed", type=int, default=0)
     p.add_argument("--out")
+    p.set_defaults(func=cmd_compare)
