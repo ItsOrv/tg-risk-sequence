@@ -56,3 +56,4 @@ def main(argv=None) -> int:
     p.add_argument("--days", type=int, default=40)
     p.add_argument("--risk-multiplier", type=float, default=40.0)
     p.add_argument("--steps", type=int, default=96)
+    p.add_argument("--epochs", type=int, default=25)
