@@ -62,3 +62,4 @@ def main(argv=None) -> int:
     p.set_defaults(func=cmd_compare)
 
     args = parser.parse_args(argv)
+    return args.func(args)
