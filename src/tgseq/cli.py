@@ -65,3 +65,4 @@ def main(argv=None) -> int:
     return args.func(args)
 
 
+if __name__ == "__main__":
