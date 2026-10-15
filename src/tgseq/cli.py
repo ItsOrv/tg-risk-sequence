@@ -60,3 +60,5 @@ def main(argv=None) -> int:
     p.add_argument("--seed", type=int, default=0)
     p.add_argument("--out")
     p.set_defaults(func=cmd_compare)
+
+    args = parser.parse_args(argv)
