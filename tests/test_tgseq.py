@@ -9,3 +9,4 @@ from tgseq.model import RiskGRU, positive_weight
 from tgseq.train import TrainConfig, split_by_account, train
 
 
+@pytest.fixture(scope="module")
