@@ -10,3 +10,4 @@ from tgseq.train import TrainConfig, split_by_account, train
 
 
 @pytest.fixture(scope="module")
+def sequences():
