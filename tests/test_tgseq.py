@@ -14,3 +14,5 @@ def sequences():
     frame = simulate(SimulationConfig(n_accounts=80, days=12, seed=0, risk_multiplier=120))
     return build_sequences(frame, SequenceSpec(steps=24, min_history_hours=24, stride_hours=12))
 
+
+def test_shapes_line_up(sequences):
