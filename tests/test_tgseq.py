@@ -16,3 +16,4 @@ def sequences():
 
 
 def test_shapes_line_up(sequences):
+    x, y, groups = sequences
