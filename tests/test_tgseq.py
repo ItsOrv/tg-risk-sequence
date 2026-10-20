@@ -19,3 +19,4 @@ def test_shapes_line_up(sequences):
     x, y, groups = sequences
     assert x.ndim == 3
     assert x.shape[1] == 24
+    assert x.shape[2] == N_CHANNELS
