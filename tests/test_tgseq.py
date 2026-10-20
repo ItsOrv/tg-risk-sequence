@@ -23,3 +23,4 @@ def test_shapes_line_up(sequences):
     assert len(y) == len(x) == len(groups)
 
 
+def test_labels_have_both_classes(sequences):
