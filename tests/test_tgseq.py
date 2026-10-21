@@ -26,3 +26,4 @@ def test_shapes_line_up(sequences):
 def test_labels_have_both_classes(sequences):
     _, y, _ = sequences
     assert set(np.unique(y)) == {0, 1}
+
