@@ -27,3 +27,5 @@ def test_labels_have_both_classes(sequences):
     _, y, _ = sequences
     assert set(np.unique(y)) == {0, 1}
 
+
+def test_sequences_are_finite(sequences):
