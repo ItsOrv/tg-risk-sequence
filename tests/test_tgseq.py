@@ -30,3 +30,4 @@ def test_labels_have_both_classes(sequences):
 
 def test_sequences_are_finite(sequences):
     x, _, _ = sequences
+    assert np.isfinite(x).all()
