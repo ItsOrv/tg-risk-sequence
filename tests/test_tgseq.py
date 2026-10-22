@@ -33,3 +33,4 @@ def test_sequences_are_finite(sequences):
     assert np.isfinite(x).all()
 
 
+def test_resampling_preserves_the_endpoints():
