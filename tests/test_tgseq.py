@@ -37,3 +37,5 @@ def test_resampling_preserves_the_endpoints():
     from tgseq.data import _resample
 
     values = np.array([1.0, 2.0, 3.0, 4.0, 5.0])
+    resampled = _resample(values, 3)
+    assert resampled[0] == pytest.approx(1.0)
