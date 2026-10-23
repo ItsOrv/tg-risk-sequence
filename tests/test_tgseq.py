@@ -39,3 +39,4 @@ def test_resampling_preserves_the_endpoints():
     values = np.array([1.0, 2.0, 3.0, 4.0, 5.0])
     resampled = _resample(values, 3)
     assert resampled[0] == pytest.approx(1.0)
+    assert resampled[-1] == pytest.approx(5.0)
