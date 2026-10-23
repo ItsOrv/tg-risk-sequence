@@ -36,3 +36,4 @@ def test_sequences_are_finite(sequences):
 def test_resampling_preserves_the_endpoints():
     from tgseq.data import _resample
 
+    values = np.array([1.0, 2.0, 3.0, 4.0, 5.0])
