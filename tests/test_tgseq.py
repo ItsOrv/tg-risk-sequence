@@ -34,3 +34,5 @@ def test_sequences_are_finite(sequences):
 
 
 def test_resampling_preserves_the_endpoints():
+    from tgseq.data import _resample
+
