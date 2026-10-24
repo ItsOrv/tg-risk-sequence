@@ -43,3 +43,4 @@ def test_resampling_preserves_the_endpoints():
     assert len(resampled) == 3
 
 
+def test_resampling_is_identity_at_matching_length():
