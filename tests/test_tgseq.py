@@ -44,3 +44,5 @@ def test_resampling_preserves_the_endpoints():
 
 
 def test_resampling_is_identity_at_matching_length():
+    from tgseq.data import _resample
+
