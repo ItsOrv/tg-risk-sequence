@@ -42,3 +42,4 @@ def test_resampling_preserves_the_endpoints():
     assert resampled[-1] == pytest.approx(5.0)
     assert len(resampled) == 3
 
+
