@@ -50,3 +50,5 @@ def test_resampling_is_identity_at_matching_length():
     np.testing.assert_allclose(_resample(values, 3), values)
 
 
+def test_dataset_normalisation_survives_a_constant_channel():
+    x = np.zeros((10, 5, 3), dtype=np.float32)
