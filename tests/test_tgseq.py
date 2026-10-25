@@ -47,3 +47,5 @@ def test_resampling_is_identity_at_matching_length():
     from tgseq.data import _resample
 
     values = np.array([1.0, 2.0, 3.0])
+    np.testing.assert_allclose(_resample(values, 3), values)
+
