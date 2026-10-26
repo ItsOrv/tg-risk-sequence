@@ -53,3 +53,4 @@ def test_resampling_is_identity_at_matching_length():
 def test_dataset_normalisation_survives_a_constant_channel():
     x = np.zeros((10, 5, 3), dtype=np.float32)
     x[:, :, 0] = np.random.default_rng(0).normal(size=(10, 5))
+    dataset = SequenceDataset(x, np.zeros(10, dtype=np.int64))
