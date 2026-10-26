@@ -56,3 +56,4 @@ def test_dataset_normalisation_survives_a_constant_channel():
     dataset = SequenceDataset(x, np.zeros(10, dtype=np.int64))
     assert torch.isfinite(dataset.x).all()
 
+
