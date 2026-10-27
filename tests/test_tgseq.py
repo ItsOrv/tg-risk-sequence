@@ -57,3 +57,5 @@ def test_dataset_normalisation_survives_a_constant_channel():
     assert torch.isfinite(dataset.x).all()
 
 
+def test_validation_uses_training_statistics():
+    rng = np.random.default_rng(0)
