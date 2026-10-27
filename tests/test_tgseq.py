@@ -59,3 +59,4 @@ def test_dataset_normalisation_survives_a_constant_channel():
 
 def test_validation_uses_training_statistics():
     rng = np.random.default_rng(0)
+    train_x = rng.normal(size=(20, 5, 3)).astype(np.float32)
