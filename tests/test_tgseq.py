@@ -62,3 +62,4 @@ def test_validation_uses_training_statistics():
     train_x = rng.normal(size=(20, 5, 3)).astype(np.float32)
     valid_x = rng.normal(size=(8, 5, 3)).astype(np.float32) + 100
 
+    train_set = SequenceDataset(train_x, np.zeros(20, dtype=np.int64))
