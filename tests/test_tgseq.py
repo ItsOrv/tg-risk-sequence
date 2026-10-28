@@ -66,3 +66,4 @@ def test_validation_uses_training_statistics():
     valid_set = SequenceDataset(valid_x, np.zeros(8, dtype=np.int64), train_set.mean, train_set.std)
 
     np.testing.assert_allclose(valid_set.mean, train_set.mean)
+    # If validation had been normalised with its own statistics it would centre
