@@ -69,3 +69,4 @@ def test_validation_uses_training_statistics():
     # If validation had been normalised with its own statistics it would centre
     # on zero and the shift would vanish.
     assert valid_set.x.mean().item() > 5
+
