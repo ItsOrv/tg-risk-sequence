@@ -67,3 +67,5 @@ def test_validation_uses_training_statistics():
 
     np.testing.assert_allclose(valid_set.mean, train_set.mean)
     # If validation had been normalised with its own statistics it would centre
+    # on zero and the shift would vanish.
+    assert valid_set.x.mean().item() > 5
