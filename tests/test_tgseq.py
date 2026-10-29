@@ -70,3 +70,5 @@ def test_validation_uses_training_statistics():
     # on zero and the shift would vanish.
     assert valid_set.x.mean().item() > 5
 
+
+def test_splits_share_no_accounts(sequences):
