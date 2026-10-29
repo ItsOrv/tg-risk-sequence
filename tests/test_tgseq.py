@@ -72,3 +72,4 @@ def test_validation_uses_training_statistics():
 
 
 def test_splits_share_no_accounts(sequences):
+    _, _, groups = sequences
