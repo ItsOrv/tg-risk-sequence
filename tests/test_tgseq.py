@@ -75,3 +75,4 @@ def test_splits_share_no_accounts(sequences):
     _, _, groups = sequences
     masks = split_by_account(groups, seed=0)
     account_sets = [set(groups[mask]) for mask in masks]
+
