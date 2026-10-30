@@ -76,3 +76,4 @@ def test_splits_share_no_accounts(sequences):
     masks = split_by_account(groups, seed=0)
     account_sets = [set(groups[mask]) for mask in masks]
 
+    assert not account_sets[0] & account_sets[1]
