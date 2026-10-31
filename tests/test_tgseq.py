@@ -80,3 +80,5 @@ def test_splits_share_no_accounts(sequences):
     assert not account_sets[0] & account_sets[2]
     assert not account_sets[1] & account_sets[2]
 
+
+def test_splits_cover_every_row(sequences):
