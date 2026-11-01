@@ -85,3 +85,4 @@ def test_splits_cover_every_row(sequences):
     _, y, groups = sequences
     masks = split_by_account(groups, seed=0)
     assert sum(mask.sum() for mask in masks) == len(y)
+
