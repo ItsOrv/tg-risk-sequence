@@ -87,3 +87,5 @@ def test_splits_cover_every_row(sequences):
     assert sum(mask.sum() for mask in masks) == len(y)
 
 
+def test_positive_weight_reflects_imbalance():
+    labels = torch.tensor([0.0] * 90 + [1.0] * 10)
