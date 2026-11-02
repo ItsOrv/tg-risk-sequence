@@ -92,3 +92,4 @@ def test_positive_weight_reflects_imbalance():
     assert positive_weight(labels).item() == pytest.approx(9.0)
 
 
+def test_positive_weight_handles_no_positives():
