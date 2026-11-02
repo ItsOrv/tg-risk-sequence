@@ -93,3 +93,5 @@ def test_positive_weight_reflects_imbalance():
 
 
 def test_positive_weight_handles_no_positives():
+    assert positive_weight(torch.zeros(10)).item() == 1.0
+
