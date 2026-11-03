@@ -96,3 +96,4 @@ def test_positive_weight_handles_no_positives():
     assert positive_weight(torch.zeros(10)).item() == 1.0
 
 
+def test_model_output_shape():
