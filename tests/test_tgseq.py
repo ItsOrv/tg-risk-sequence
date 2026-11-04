@@ -102,3 +102,4 @@ def test_model_output_shape():
     assert output.shape == (4,)
 
 
+def test_model_learns_a_separable_signal():
