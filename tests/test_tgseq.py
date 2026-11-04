@@ -105,3 +105,4 @@ def test_model_output_shape():
 def test_model_learns_a_separable_signal():
     """A planted signal must be learnable, otherwise the loop is broken."""
     rng = np.random.default_rng(0)
+    x = rng.normal(size=(900, 16, 3)).astype(np.float32)
