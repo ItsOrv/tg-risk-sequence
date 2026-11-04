@@ -100,3 +100,5 @@ def test_model_output_shape():
     model = RiskGRU(n_channels=3, hidden=8)
     output = model(torch.randn(4, 12, 3))
     assert output.shape == (4,)
+
+
