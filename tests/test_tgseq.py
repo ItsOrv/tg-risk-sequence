@@ -108,3 +108,4 @@ def test_model_learns_a_separable_signal():
     x = rng.normal(size=(900, 16, 3)).astype(np.float32)
     # A signal spread over the whole sequence, not one timestep: the point is
     # that the loop optimises, not that a GRU can memorise a single position.
+    y = (x[:, :, 0].mean(axis=1) > 0).astype(np.int64)
