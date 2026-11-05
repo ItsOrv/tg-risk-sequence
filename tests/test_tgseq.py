@@ -110,3 +110,5 @@ def test_model_learns_a_separable_signal():
     # that the loop optimises, not that a GRU can memorise a single position.
     y = (x[:, :, 0].mean(axis=1) > 0).astype(np.int64)
     groups = np.arange(900)
+
+    _, report = train(x, y, groups, TrainConfig(epochs=20, hidden=16, seed=0))
