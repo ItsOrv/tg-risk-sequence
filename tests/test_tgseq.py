@@ -112,3 +112,4 @@ def test_model_learns_a_separable_signal():
     groups = np.arange(900)
 
     _, report = train(x, y, groups, TrainConfig(epochs=20, hidden=16, seed=0))
+    assert report["test_ap"] > 0.85
