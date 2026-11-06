@@ -115,3 +115,4 @@ def test_model_learns_a_separable_signal():
     assert report["test_ap"] > 0.85
 
 
+def test_training_refuses_a_split_without_positives():
