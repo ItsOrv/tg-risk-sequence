@@ -120,3 +120,5 @@ def test_training_refuses_a_split_without_positives():
     y = np.zeros(30, dtype=np.int64)
     with pytest.raises(ValueError, match="no positives"):
         train(x, y, np.arange(30), TrainConfig(epochs=1))
+
+
