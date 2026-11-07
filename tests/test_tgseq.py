@@ -118,3 +118,4 @@ def test_model_learns_a_separable_signal():
 def test_training_refuses_a_split_without_positives():
     x = np.zeros((30, 8, 3), dtype=np.float32)
     y = np.zeros(30, dtype=np.int64)
+    with pytest.raises(ValueError, match="no positives"):
