@@ -123,3 +123,5 @@ def test_training_refuses_a_split_without_positives():
 
 
 def test_summaries_have_six_stats_per_channel(sequences):
+    x, _, _ = sequences
+    assert summarise(x).shape == (len(x), x.shape[2] * 6)
