@@ -122,3 +122,4 @@ def test_training_refuses_a_split_without_positives():
         train(x, y, np.arange(30), TrainConfig(epochs=1))
 
 
+def test_summaries_have_six_stats_per_channel(sequences):
