@@ -126,3 +126,5 @@ def test_summaries_have_six_stats_per_channel(sequences):
     x, _, _ = sequences
     assert summarise(x).shape == (len(x), x.shape[2] * 6)
 
+
+def test_baseline_runs_and_reports_prevalence(sequences):
