@@ -130,3 +130,5 @@ def test_summaries_have_six_stats_per_channel(sequences):
 def test_baseline_runs_and_reports_prevalence(sequences):
     x, y, groups = sequences
     report = run_baseline(x, y, groups, seed=0, max_iter=25)
+    assert 0 < report["prevalence"] < 1
+    assert report["test_rows"] > 0
