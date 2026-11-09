@@ -128,3 +128,4 @@ def test_summaries_have_six_stats_per_channel(sequences):
 
 
 def test_baseline_runs_and_reports_prevalence(sequences):
+    x, y, groups = sequences
