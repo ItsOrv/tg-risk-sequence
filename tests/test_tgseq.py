@@ -132,3 +132,4 @@ def test_baseline_runs_and_reports_prevalence(sequences):
     report = run_baseline(x, y, groups, seed=0, max_iter=25)
     assert 0 < report["prevalence"] < 1
     assert report["test_rows"] > 0
+    assert 0 <= report["test_ap"] <= 1
