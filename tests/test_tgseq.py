@@ -136,3 +136,5 @@ def test_baseline_runs_and_reports_prevalence(sequences):
 
 
 def test_spec_rejects_nonsense():
+    with pytest.raises(ValueError, match="steps"):
+        SequenceSpec(steps=1)
