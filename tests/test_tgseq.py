@@ -139,3 +139,4 @@ def test_spec_rejects_nonsense():
     with pytest.raises(ValueError, match="steps"):
         SequenceSpec(steps=1)
     with pytest.raises(ValueError, match="min_history_hours"):
+        SequenceSpec(min_history_hours=0)
