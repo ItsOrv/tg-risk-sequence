@@ -17,3 +17,5 @@ jobs:
           python-version: '3.12'
           cache: pip
 
+      - name: Install
+        run: |
