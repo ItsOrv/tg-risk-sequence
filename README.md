@@ -5,3 +5,5 @@ degradation, or does the extra capacity buy nothing?
 
 In [tg-account-risk](https://github.com/ItsOrv/tg-account-risk) a gradient
 boosting model only started working once I added whole-history features by
+hand — how many trust transitions an account had made, and how often. That is
+the kind of structure a recurrent model is supposed to find on its own. So:
