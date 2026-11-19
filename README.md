@@ -18,3 +18,5 @@ that changes is the representation.
 ## Answer
 
 ```
+tgseq compare --accounts 600 --days 40 --risk-multiplier 40 --seed N
+```
