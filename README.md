@@ -24,3 +24,4 @@ tgseq compare --accounts 600 --days 40 --risk-multiplier 40 --seed N
 | seed | GRU test AP | gradient boosting test AP | prevalence |
 |---|---|---|---|
 | 1 | 0.0810 | 0.0796 | 0.0634 |
+| 2 | 0.0722 | **0.0857** | 0.0485 |
