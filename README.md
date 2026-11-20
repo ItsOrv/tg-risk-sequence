@@ -21,3 +21,4 @@ that changes is the representation.
 tgseq compare --accounts 600 --days 40 --risk-multiplier 40 --seed N
 ```
 
+| seed | GRU test AP | gradient boosting test AP | prevalence |
