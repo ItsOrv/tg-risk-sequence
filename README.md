@@ -30,3 +30,4 @@ tgseq compare --accounts 600 --days 40 --risk-multiplier 40 --seed N
 
 The sequence model loses. Not by much, and not on every seed, but it never
 clearly wins and on average it comes out behind six summary statistics per
+channel — while taking about 200× as long to train.
