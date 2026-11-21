@@ -27,3 +27,4 @@ tgseq compare --accounts 600 --days 40 --risk-multiplier 40 --seed N
 | 2 | 0.0722 | **0.0857** | 0.0485 |
 | 3 | 0.0732 | **0.0963** | 0.0546 |
 | mean | 0.0755 | **0.0872** | |
+
