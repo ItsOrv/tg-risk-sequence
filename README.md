@@ -28,3 +28,5 @@ tgseq compare --accounts 600 --days 40 --risk-multiplier 40 --seed N
 | 3 | 0.0732 | **0.0963** | 0.0546 |
 | mean | 0.0755 | **0.0872** | |
 
+The sequence model loses. Not by much, and not on every seed, but it never
+clearly wins and on average it comes out behind six summary statistics per
