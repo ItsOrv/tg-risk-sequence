@@ -34,3 +34,4 @@ channel — while taking about 200× as long to train.
 
 That is the useful result. "Try a sequence model" is the obvious next step when
 a tabular baseline plateaus, and here it is the wrong one: the ceiling is the
+number of positive events, not the representation. With roughly 330 positives
