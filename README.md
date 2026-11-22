@@ -37,3 +37,4 @@ a tabular baseline plateaus, and here it is the wrong one: the ceiling is the
 number of positive events, not the representation. With roughly 330 positives
 per test split there is not enough signal for the extra capacity to find, and a
 week spent on attention instead would not have moved it either.
+
