@@ -43,3 +43,4 @@ simulator, not a general claim about sequence models on telemetry. A different
 generative process — one where the timing of recent events actually carries
 information — could easily reverse it.
 
+## What is in here
