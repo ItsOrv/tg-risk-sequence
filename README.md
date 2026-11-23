@@ -38,3 +38,5 @@ number of positive events, not the representation. With roughly 330 positives
 per test split there is not enough signal for the extra capacity to find, and a
 week spent on attention instead would not have moved it either.
 
+Worth being clear about what this does not show. It is three seeds of one
+simulator, not a general claim about sequence models on telemetry. A different
