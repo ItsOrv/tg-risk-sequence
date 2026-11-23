@@ -40,3 +40,4 @@ week spent on attention instead would not have moved it either.
 
 Worth being clear about what this does not show. It is three seeds of one
 simulator, not a general claim about sequence models on telemetry. A different
+generative process — one where the timing of recent events actually carries
