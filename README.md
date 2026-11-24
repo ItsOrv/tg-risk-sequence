@@ -47,3 +47,4 @@ information — could easily reverse it.
 
 ```
 src/tgseq/data.py      histories to fixed-length tensors, account-disjoint
+src/tgseq/model.py     GRU, small on purpose
