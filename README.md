@@ -46,3 +46,4 @@ information — could easily reverse it.
 ## What is in here
 
 ```
+src/tgseq/data.py      histories to fixed-length tensors, account-disjoint
