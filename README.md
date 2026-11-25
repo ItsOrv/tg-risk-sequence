@@ -51,3 +51,5 @@ src/tgseq/model.py     GRU, small on purpose
 src/tgseq/train.py     training loop, early stopping on validation AP
 src/tgseq/baseline.py  the same data as summary statistics
 src/tgseq/cli.py       tgseq compare
+```
+
