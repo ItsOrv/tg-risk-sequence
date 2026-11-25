@@ -53,3 +53,4 @@ src/tgseq/baseline.py  the same data as summary statistics
 src/tgseq/cli.py       tgseq compare
 ```
 
+Two details that decide whether the comparison means anything:
