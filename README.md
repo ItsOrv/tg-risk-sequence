@@ -57,3 +57,4 @@ Two details that decide whether the comparison means anything:
 
 **Splits are by account, not by row.** Adjacent windows from one account share
 almost all their history, so a row-wise split puts near-duplicates on both
+sides and every number comes out flattering.
