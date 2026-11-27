@@ -60,3 +60,4 @@ almost all their history, so a row-wise split puts near-duplicates on both
 sides and every number comes out flattering.
 
 **Validation and test are normalised with training statistics.** Fitting the
+scaler on everything leaks the test distribution into training. There is a test
