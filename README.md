@@ -63,3 +63,4 @@ sides and every number comes out flattering.
 scaler on everything leaks the test distribution into training. There is a test
 for this that would catch it if someone changed it back.
 
+**The baseline trains on train+validation.** The GRU spends a validation split
