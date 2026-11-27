@@ -61,3 +61,5 @@ sides and every number comes out flattering.
 
 **Validation and test are normalised with training statistics.** Fitting the
 scaler on everything leaks the test distribution into training. There is a test
+for this that would catch it if someone changed it back.
+
