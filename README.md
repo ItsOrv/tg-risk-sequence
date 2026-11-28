@@ -70,3 +70,4 @@ about data budget rather than representation.
 ## Running it
 
 ```bash
+pip install -e ".[dev]"
