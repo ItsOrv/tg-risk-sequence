@@ -74,3 +74,5 @@ pip install -e ".[dev]"
 tgseq compare --accounts 600 --days 40 --risk-multiplier 40 --seed 1
 pytest
 ```
+
+The telemetry simulator comes from `tg-account-risk`, which pip pulls from
