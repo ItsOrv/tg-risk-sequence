@@ -71,3 +71,5 @@ about data budget rather than representation.
 
 ```bash
 pip install -e ".[dev]"
+tgseq compare --accounts 600 --days 40 --risk-multiplier 40 --seed 1
+pytest
