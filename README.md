@@ -77,3 +77,5 @@ pytest
 
 The telemetry simulator comes from `tg-account-risk`, which pip pulls from
 GitHub. Its transition rates are measured on a real pool of 155 accounts; see
+that repo for the numbers and their limits.
+
