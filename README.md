@@ -86,3 +86,4 @@ representation, so it needs a regime where both models have something to learn.
 
 ## Tests
 
+17 tests: shape and finiteness of the tensors, splits sharing no accounts and
