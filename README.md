@@ -82,3 +82,4 @@ that repo for the numbers and their limits.
 `--risk-multiplier 40` raises the degradation rate well above what the real
 pool produces. At the observed rate there are not enough positives to train
 anything, which is the finding of the other repo; this one is about
+representation, so it needs a regime where both models have something to learn.
