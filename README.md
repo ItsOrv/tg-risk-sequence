@@ -90,3 +90,5 @@ representation, so it needs a regime where both models have something to learn.
 covering every row, normalisation using training statistics only, `pos_weight`
 tracking the imbalance, and a planted-signal test that fails if the training
 loop stops optimising.
+
+## Licence
