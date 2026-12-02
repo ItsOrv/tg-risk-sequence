@@ -87,3 +87,5 @@ representation, so it needs a regime where both models have something to learn.
 ## Tests
 
 17 tests: shape and finiteness of the tensors, splits sharing no accounts and
+covering every row, normalisation using training statistics only, `pos_weight`
+tracking the imbalance, and a planted-signal test that fails if the training
