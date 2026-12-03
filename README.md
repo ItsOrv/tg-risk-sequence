@@ -93,3 +93,4 @@ loop stops optimising.
 
 ## Licence
 
+MIT.
